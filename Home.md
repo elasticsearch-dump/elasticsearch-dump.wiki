@@ -21,5 +21,10 @@ elasticdump \
   --output-index=demo/dump \
   --type=data
 ```
+Content in **http_auth_file**:
 
+```
+user=<username>
+password=<password>
+```
 **NOTE**: In second way, all your servers must use the same basic authentication.
